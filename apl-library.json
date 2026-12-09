@@ -1,20 +1,20 @@
 {
-  "name": "bpyutils",
-  "package": "bpyutils",
-  "version": "1.0.0",
-  "title": "مكتبة bpyutils — مكتبة bpyutils للغة APL للغة APL",
-  "description": "مكتبة bpyutils للغة APL. كلمات عربية للغة APL تلف حزمة bpyutils.",
-  "entry": "bpyutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bpyutils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bpyutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bpyutils"
+ "name": "bpyutils",
+ "package": "bpyutils",
+ "version": "1.0.0",
+ "title": "مكتبة bpyutils للغة APL",
+ "description": "مكتبة bpyutils للغة APL. كلمات عربية للغة APL تلف حزمة bpyutils.",
+ "entry": "bpyutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bpyutils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bpyutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bpyutils"
 }
